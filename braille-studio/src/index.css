@@ -1,0 +1,74 @@
+:root {
+  --bg: #f4f6f8;
+  --surface: #ffffff;
+  --surface-2: #f8fafc;
+  --border: #d9dee5;
+  --text: #1f2733;
+  --text-soft: #5b6675;
+  --primary: #0f6b5c;
+  --primary-soft: #dff0ec;
+  --accent: #b45309;
+  --dot-initial: #1d4ed8;
+  --dot-final: #047857;
+  --dot-tone: #be123c;
+  --dot-sign: #7c3aed;
+  --dot-letter: #0e7490;
+  --dot-punct: #525252;
+  --dot-connector: #b45309;
+  --dot-unknown: #dc2626;
+  --danger: #dc2626;
+  --radius: 10px;
+  --shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+  font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #11161c;
+    --surface: #1a212b;
+    --surface-2: #212a36;
+    --border: #2c3744;
+    --text: #e6ebf2;
+    --text-soft: #9aa7b6;
+    --primary: #34c7a8;
+    --primary-soft: #13322c;
+    --accent: #f59e0b;
+    --dot-initial: #7aa2ff;
+    --dot-final: #4ade80;
+    --dot-tone: #fb7185;
+    --dot-sign: #c084fc;
+    --dot-letter: #22d3ee;
+    --dot-punct: #cbd5e1;
+    --dot-connector: #fbbf24;
+    --dot-unknown: #f87171;
+    --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    color-scheme: dark;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  margin: 0 0 0.5em;
+  line-height: 1.3;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+code, pre {
+  font-family: 'Cascadia Mono', Consolas, 'Noto Sans Symbols', monospace;
+}
